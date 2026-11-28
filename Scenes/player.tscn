@@ -257,11 +257,12 @@ height = 36.0
 
 [node name="Player" type="CharacterBody2D" unique_id=21843387]
 scale = Vector2(3, 3)
+collision_layer = 2
 script = ExtResource("1_cvnsp")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1528669861]
 sprite_frames = SubResource("SpriteFrames_upi4o")
-animation = &"jump"
+animation = &"idle"
 autoplay = "idle"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1299859676]
