@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 400.0
+const SPEED = 500.0
 const JUMP_VELOCITY = -600.0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 

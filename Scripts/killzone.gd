@@ -4,7 +4,7 @@ extends Area2D
 
 
 func _on_body_entered(body: Node2D) -> void:
-	
+	print("killzone triggered:", body.name)
 	body.get_node("CollisionShape2D").queue_free()
 	timer.start()
 

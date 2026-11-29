@@ -3,6 +3,10 @@
 [ext_resource type="Texture2D" uid="uid://swssjdevadub" path="res://Assets/male_hero_free/male_hero.png" id="1_2mvbs"]
 [ext_resource type="Script" uid="uid://cnxhuxnuytrn8" path="res://Scripts/player_1.gd" id="1_tmdyv"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bkimo"]
+radius = 12.0
+height = 42.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_tmdyv"]
 atlas = ExtResource("1_2mvbs")
 region = Rect2(0, 128, 128, 128)
@@ -224,20 +228,17 @@ animations = [{
 "speed": 13.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_bkimo"]
-radius = 12.0
-height = 42.0
-
 [node name="Player_1" type="CharacterBody2D" unique_id=886670915]
+collision_layer = 3
 script = ExtResource("1_tmdyv")
-
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1468133010]
-scale = Vector2(2, 2)
-sprite_frames = SubResource("SpriteFrames_upi4o")
-animation = &"jump"
-frame_progress = 0.35409302
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1558775986]
 position = Vector2(0, -7)
 scale = Vector2(2, 2)
 shape = SubResource("CapsuleShape2D_bkimo")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1468133010]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_upi4o")
+animation = &"jump"
+frame_progress = 0.97603005
