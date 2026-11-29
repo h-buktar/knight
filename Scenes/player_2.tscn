@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://dh7id8667xi1c"]
 
+[ext_resource type="Script" uid="uid://cjwk4051c4hcn" path="res://Scripts/player_2.gd" id="1_cgts5"]
 [ext_resource type="Texture2D" uid="uid://dco1sliidwhqx" path="res://Assets/GandalfHardcore Archer black sheet.png" id="1_mkara"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_cgts5"]
@@ -169,7 +170,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_sc7t3")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"shoot",
 "speed": 10.0
 }]
@@ -179,13 +180,15 @@ radius = 18.0
 height = 54.0
 
 [node name="player_2" type="CharacterBody2D" unique_id=855370660]
+script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]
 sprite_frames = SubResource("SpriteFrames_upi4o")
-animation = &"run"
+animation = &"shoot"
 autoplay = "idle"
-frame_progress = 0.11541826
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680934643]
 position = Vector2(-8, 10)
 shape = SubResource("CapsuleShape2D_mcfkd")
+
+[connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]
