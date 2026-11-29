@@ -1832,6 +1832,14 @@ sources/2 = SubResource("TileSetAtlasSource_1l0tm")
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_upi4o"]
 distance = 10.0
 
+[sub_resource type="FontVariation" id="FontVariation_h4fw4"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_v158k"]
+font = SubResource("FontVariation_h4fw4")
+font_size = 32
+font_color = Color(1, 0.93333334, 0.08627451, 1)
+outline_color = Color(1.8247963, 0.62295645, 1.8247963, 1)
+
 [node name="game" type="Node2D" unique_id=1167965041]
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1044463859]
@@ -2260,3 +2268,13 @@ z_index = -1
 position = Vector2(11781.501, -277.0001)
 scale = Vector2(24.010744, 4.4277344)
 texture = ExtResource("8_v158k")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=713535705]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=100830261]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "COINS COLLECTED: 0"
+label_settings = SubResource("LabelSettings_v158k")
+
+[connection signal="coin_collected" from="COINS/Coin" to="." method="_on_coin_coin_collected"]

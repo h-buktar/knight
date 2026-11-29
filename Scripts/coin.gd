@@ -1,11 +1,13 @@
 extends Area2D
 
-
+signal coin_collected
 
 
 
 func _on_body_entered(body: Node2D) -> void:
-	print("coin")
+	if body.name == "Player":
+		body.collect_coin()
+		
 	$CollisionShape2D.set_deferred("disables" , true)
 	
 	$PickupSound.play()
