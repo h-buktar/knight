@@ -1848,7 +1848,7 @@ tile_map_data = PackedByteArray("AAAgABoAAAALAAYAAAAgABsAAAALAAYAAAAgABwAAAALAAY
 tile_set = SubResource("TileSet_upi4o")
 
 [node name="Player" parent="." unique_id=21843387 instance=ExtResource("1_ebmjs")]
-position = Vector2(17472, -821)
+position = Vector2(585, 360)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=554157824]
 position = Vector2(4, 0)
@@ -2265,7 +2265,7 @@ position = Vector2(-4981, 512)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=480429106]
 z_index = -1
-position = Vector2(11781.501, -277.0001)
+position = Vector2(11800, -197)
 scale = Vector2(24.010744, 4.4277344)
 texture = ExtResource("8_v158k")
 
