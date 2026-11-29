@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://0ow42rplrpil" path="res://Assets/coin.png" id="1_2qo34"]
 [ext_resource type="Script" uid="uid://c80x0xb7ub8x5" path="res://Scripts/coin.gd" id="1_jgi06"]
+[ext_resource type="AudioStream" uid="uid://cvmpi33o7egjx" path="res://Assets/coin.wav" id="3_g537i"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jgi06"]
 atlas = ExtResource("1_2qo34")
@@ -109,5 +110,8 @@ autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186431196]
 shape = SubResource("CircleShape2D_upi4o")
+
+[node name="PickupSound" type="AudioStreamPlayer2D" parent="." unique_id=213041260]
+stream = ExtResource("3_g537i")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
