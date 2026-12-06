@@ -14,6 +14,8 @@ func _physics_process(delta: float) -> void:
 	
 	
 	var direction := Input.get_axis("move left", "move right")
+	if direction != 0 and not is_shooting:
+		print("RUN SHOULD PLAY")
 	# FLIP THE SPRITE
 	if direction > 0:
 		animated_sprite.flip_h = false
@@ -23,11 +25,12 @@ func _physics_process(delta: float) -> void:
 			facing_direction = -1
 			
 			# play animations
-	if is_on_floor():
-		if direction == 0:
-			animated_sprite.play("idle")
+	if not is_shooting:
+		if is_on_floor():
+			if direction == 0:
+				animated_sprite.play("idle")
 		else:
-				animated_sprite.play("run")
+			animated_sprite.play("run")
 	
 	if direction:
 		velocity.x = direction * SPEED
@@ -38,12 +41,14 @@ func _physics_process(delta: float) -> void:
 
 
 func _input(event):
-	if event.is_action_pressed("shoot") and not is_shooting:
-		is_shooting = true
-		animated_sprite.play("shoot")
+	if event.is_action_pressed("shoot"):
+		print("SHOOT KEY DETECTED!")
+		if not is_shooting:
+			is_shooting = true
+			animated_sprite.play("shoot")
 		
 
 func _on_animated_sprite_2d_animation_finished() -> void:
 	if animated_sprite.animation == "shoot":
 		is_shooting = false
-		animated_sprite.play("idle")
+		
