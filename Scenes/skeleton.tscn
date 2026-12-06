@@ -97,7 +97,7 @@ height = 36.0
 script = ExtResource("1_vd5x3")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1372611781]
-scale = Vector2(4, 4)
+scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 autoplay = "default"
 frame_progress = 0.92758375
