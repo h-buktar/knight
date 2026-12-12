@@ -229,8 +229,8 @@ animations = [{
 }]
 
 [node name="Player_1" type="CharacterBody2D" unique_id=886670915]
-z_index = 1
-collision_layer = 3
+position = Vector2(-1, 0)
+collision_layer = 2
 script = ExtResource("1_tmdyv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1558775986]

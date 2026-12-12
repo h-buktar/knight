@@ -273,7 +273,7 @@ height = 42.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
 size = Vector2(20, 35)
 
-[node name="player_2" type="CharacterBody2D" unique_id=855370660]
+[node name="player_2" type="CharacterBody2D" unique_id=855370660 groups=["player"]]
 script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]

@@ -4,8 +4,15 @@ extends Area2D
 
 
 func _on_body_entered(body: Node2D) -> void:
+	if not body.is_in_group("player"):
+		return
+		
 	print("killzone triggered:", body.name)
-	body.get_node("CollisionShape2D").queue_free()
+	var collision_shape = body.get_node_or_null("CollisionShape2D")
+	
+	if collision_shape != null:
+		collision_shape.queue_free()
+	
 	timer.start()
 
 func _on_timer_timeout() -> void:
