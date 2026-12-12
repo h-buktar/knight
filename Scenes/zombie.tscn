@@ -136,7 +136,8 @@ height = 72.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
 size = Vector2(464, 67)
 
-[node name="Zombie" type="CharacterBody2D" unique_id=683605857]
+[node name="Zombie" type="CharacterBody2D" unique_id=683605857 groups=["enemies"]]
+position = Vector2(-1, 0)
 script = ExtResource("1_iyl7r")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=77052561]

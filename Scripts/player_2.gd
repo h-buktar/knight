@@ -25,7 +25,10 @@ func _physics_process(delta: float) -> void:
 	elif direction < 0:
 		animated_sprite.flip_h = true
 		facing_direction  = -1
-	hit_box.position.x = hit_box_offset_x * facing_direction
+	if animated_sprite.flip_h:
+		hit_box.position.x = -hit_box_offset_x
+	else:
+		hit_box.position.x = hit_box_offset_x
 	
 	
 	if direction != 0 and not is_attacking:

@@ -277,4 +277,4 @@ position = Vector2(26, -33)
 zoom = Vector2(1.5, 1.5)
 
 [node name="Zombie" parent="." unique_id=683605857 instance=ExtResource("3_76ybr")]
-position = Vector2(162, -64)
+position = Vector2(411, -66)
