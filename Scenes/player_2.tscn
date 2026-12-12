@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dxx835864mblu" path="res://Assets/FREE_Samurai 2D Pixel Art v1.2/FREE_Samurai 2D Pixel Art v1.2/Sprites/HURT.png" id="3_6cafw"]
 [ext_resource type="Texture2D" uid="uid://cg0tj0qxqwv80" path="res://Assets/FREE_Samurai 2D Pixel Art v1.2/FREE_Samurai 2D Pixel Art v1.2/Sprites/IDLE.png" id="4_mtyrt"]
 [ext_resource type="Texture2D" uid="uid://b02y2t57qvw3e" path="res://Assets/FREE_Samurai 2D Pixel Art v1.2/FREE_Samurai 2D Pixel Art v1.2/Sprites/RUN.png" id="5_bth63"]
+[ext_resource type="AudioStream" uid="uid://br2s22iqf3nqv" path="res://Assets/fahhh_KcgAXfs.mp3" id="6_6cafw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_8os5a"]
 atlas = ExtResource("2_eus2p")
@@ -273,7 +274,7 @@ height = 42.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
 size = Vector2(20, 35)
 
-[node name="player_2" type="CharacterBody2D" unique_id=855370660 groups=["player"]]
+[node name="player_2" type="CharacterBody2D" unique_id=855370660]
 script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]
@@ -293,5 +294,8 @@ metadata/_edit_group_ = true
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=2065836280]
 position = Vector2(1, 1)
 shape = SubResource("RectangleShape2D_upi4o")
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=859632706]
+stream = ExtResource("6_6cafw")
 
 [connection signal="animation_finished" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_finished"]

@@ -4,6 +4,8 @@ extends CharacterBody2D
 const SPEED = 300.0
 var facing_direction = 1
 var is_attacking = false
+var is_dead = false
+
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hit_box: Area2D = $HitBox
 var hit_box_offset_x: float
@@ -70,3 +72,20 @@ func _on_animated_sprite_2d_animation_finished() -> void:
 	if animated_sprite.animation == "attack":
 		is_attacking = false
 		
+
+
+
+
+func die():
+	if is_dead:
+		return
+	is_dead = true
+		
+	set_physics_process(false)
+	set_process_input(false)
+		
+	$AnimatedSprite2D.play("die")
+	$DeathSound.play()
+		
+	await $AnimatedSprite2D.animation_finished
+	get_tree().reload_current_scene()
