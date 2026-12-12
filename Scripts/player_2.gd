@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-
+const JUMP_VELOCITY = -400.0
 const SPEED = 300.0
 var facing_direction = 1
 var is_attacking = false
@@ -18,6 +18,8 @@ func _ready():
 
 
 func _physics_process(delta: float) -> void:
+	if Input.is_action_just_pressed("jump") and is_on_floor():
+		velocity.y = JUMP_VELOCITY
 	var direction := Input.get_axis("move left", "move right")
 	if not is_on_floor():
 		velocity += get_gravity() * delta
@@ -51,7 +53,8 @@ func _physics_process(delta: float) -> void:
 				animated_sprite.play("idle")
 		else:
 			animated_sprite.play("run")
-	
+	else:
+		animated_sprite.play("jump")
 	if direction:
 		velocity.x = direction * SPEED
 	else:

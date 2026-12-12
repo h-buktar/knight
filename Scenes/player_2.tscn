@@ -290,7 +290,7 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_mcfkd"]
-height = 42.0
+height = 52.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
 size = Vector2(20, 35)
@@ -299,6 +299,7 @@ size = Vector2(20, 35)
 script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]
+scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 animation = &"die"
 autoplay = "idle"
@@ -306,11 +307,11 @@ frame = 3
 frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680934643]
-position = Vector2(0, 15)
+position = Vector2(1, 26)
 shape = SubResource("CapsuleShape2D_mcfkd")
 
 [node name="HitBox" type="Area2D" parent="." unique_id=943638425]
-position = Vector2(49, 16)
+position = Vector2(43, 23)
 monitoring = false
 metadata/_edit_group_ = true
 
