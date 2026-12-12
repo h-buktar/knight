@@ -2,16 +2,12 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dco1sliidwhqx"
-path="res://.godot/imported/GandalfHardcore Archer black sheet.png-16e2f2ed8e6175dfaeec1d5d241ee220.ctex"
-metadata={
-"vram_texture": false
-}
+uid="uid://dd1px1ttxk2de"
+valid=false
 
 [deps]
 
-source_file="res://Assets/GandalfHardcore Archer black sheet.png"
-dest_files=["res://.godot/imported/GandalfHardcore Archer black sheet.png-16e2f2ed8e6175dfaeec1d5d241ee220.ctex"]
+source_file="res://Assets/Free-Urban-Zombie-Sprite-Sheet-Pixel-Art-Pack/__MACOSX/Zombie_1/._Walk.png"
 
 [params]
 

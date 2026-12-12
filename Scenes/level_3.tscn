@@ -273,3 +273,4 @@ tile_set = SubResource("TileSet_upi4o")
 position = Vector2(26, -33)
 
 [node name="Camera2D" type="Camera2D" parent="player_2" unique_id=840992515]
+zoom = Vector2(1.5, 1.5)

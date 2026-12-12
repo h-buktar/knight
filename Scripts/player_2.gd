@@ -15,7 +15,8 @@ func _physics_process(delta: float) -> void:
 	
 	var direction := Input.get_axis("move left", "move right")
 	if direction != 0 and not is_attacking:
-		print("RUN SHOULD PLAY")
+		animated_sprite.play("run")
+		
 	# FLIP THE SPRITE
 	if direction > 0:
 		animated_sprite.flip_h = false
