@@ -229,6 +229,7 @@ animations = [{
 }]
 
 [node name="Player_1" type="CharacterBody2D" unique_id=886670915]
+z_index = 1
 collision_layer = 3
 script = ExtResource("1_tmdyv")
 
