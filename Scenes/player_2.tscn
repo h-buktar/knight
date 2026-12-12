@@ -286,6 +286,7 @@ position = Vector2(0, 15)
 shape = SubResource("CapsuleShape2D_mcfkd")
 
 [node name="HitBox" type="Area2D" parent="." unique_id=943638425]
+position = Vector2(2, 0)
 monitoring = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=2065836280]

@@ -5,15 +5,29 @@ const SPEED = 300.0
 var facing_direction = 1
 var is_attacking = false
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var hit_box: Area2D = $HitBox
+var hit_box_offset_x: float
+
+func _ready():
+	hit_box.monitoring = false
+	hit_box_offset_x = abs(hit_box.position.x)
+
+
+
 
 func _physics_process(delta: float) -> void:
-	# Add the gravity.
+	var direction := Input.get_axis("move left", "move right")
 	if not is_on_floor():
 		velocity += get_gravity() * delta
-
+	if direction > 0:
+		animated_sprite.flip_h = false
+		facing_direction = 1
+	elif direction < 0:
+		animated_sprite.flip_h = true
+		facing_direction  = -1
+	hit_box.position.x = hit_box_offset_x * facing_direction
 	
 	
-	var direction := Input.get_axis("move left", "move right")
 	if direction != 0 and not is_attacking:
 		animated_sprite.play("run")
 		
