@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://77t08bdjdcf5" path="res://Assets/free.png" id="1_ng0s0"]
 [ext_resource type="PackedScene" uid="uid://dh7id8667xi1c" path="res://Scenes/player_2.tscn" id="2_g5cw1"]
+[ext_resource type="PackedScene" uid="uid://cl8c0ghq60erd" path="res://Scenes/zombie.tscn" id="3_76ybr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g5cw1"]
 texture = ExtResource("1_ng0s0")
@@ -274,3 +275,6 @@ position = Vector2(26, -33)
 
 [node name="Camera2D" type="Camera2D" parent="player_2" unique_id=840992515]
 zoom = Vector2(1.5, 1.5)
+
+[node name="Zombie" parent="." unique_id=683605857 instance=ExtResource("3_76ybr")]
+position = Vector2(162, -64)
