@@ -3,7 +3,7 @@ extends CharacterBody2D
 
 const SPEED = 300.0
 var facing_direction = 1
-var is_shooting = false
+var is_attacking = false
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
@@ -14,7 +14,7 @@ func _physics_process(delta: float) -> void:
 	
 	
 	var direction := Input.get_axis("move left", "move right")
-	if direction != 0 and not is_shooting:
+	if direction != 0 and not is_attacking:
 		print("RUN SHOULD PLAY")
 	# FLIP THE SPRITE
 	if direction > 0:
@@ -25,7 +25,7 @@ func _physics_process(delta: float) -> void:
 			facing_direction = -1
 			
 			# play animations
-	if not is_shooting:
+	if not is_attacking:
 		if is_on_floor():
 			if direction == 0:
 				animated_sprite.play("idle")
@@ -41,14 +41,14 @@ func _physics_process(delta: float) -> void:
 
 
 func _input(event):
-	if event.is_action_pressed("shoot"):
-		print("SHOOT KEY DETECTED!")
-		if not is_shooting:
-			is_shooting = true
-			animated_sprite.play("shoot")
+	if event.is_action_pressed("attack"):
+		print("ATTACK KEY DETECTED!")
+		if not is_attacking:
+			is_attacking = true
+			animated_sprite.play("attack")
 		
 
 func _on_animated_sprite_2d_animation_finished() -> void:
-	if animated_sprite.animation == "shoot":
-		is_shooting = false
+	if animated_sprite.animation == "attack":
+		is_attacking = false
 		
