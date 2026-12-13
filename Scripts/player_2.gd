@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-const JUMP_VELOCITY = -400.0
-const SPEED = 300.0
+const JUMP_VELOCITY = -600.0
+const SPEED = 500.0
 var facing_direction = 1
 var is_attacking = false
 var is_dead = false
