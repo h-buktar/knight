@@ -101,20 +101,22 @@ func die():
 	
 func take_damage():
 	print("TAKE DAMAGE CALLED")
+	
 	if is_dead or damage_cooldown:
+		print("DAMAGE BLOCKED")
 		return
 		
-		health -= 1
-		print("CURRENT Health:", health)
+	health -= 1
+	print("CURRENT Health:", health)
 		
-		damage_cooldown = true
+	damage_cooldown = true
 		
-		if health <= 0:
+	if health <= 0:
 			die()
 			return
 			
-			await get_tree().create_timer(1.0).timeout
-			damage_cooldown = false
+	await get_tree().create_timer(1.0).timeout
+	damage_cooldown = false
 	
 	
 	
