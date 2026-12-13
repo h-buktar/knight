@@ -297,6 +297,7 @@ height = 86.0
 size = Vector2(37, 55)
 
 [node name="player_2" type="CharacterBody2D" unique_id=855370660]
+collision_layer = 3
 script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]

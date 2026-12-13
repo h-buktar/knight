@@ -138,6 +138,7 @@ size = Vector2(464, 90)
 
 [node name="Zombie" type="CharacterBody2D" unique_id=683605857]
 position = Vector2(-1, 0)
+collision_layer = 3
 script = ExtResource("1_iyl7r")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=77052561]
