@@ -1006,5 +1006,5 @@ position = Vector2(36263, 1584)
 [node name="Zombie21" parent="." unique_id=305296870 instance=ExtResource("3_76ybr")]
 position = Vector2(37638, 1581)
 
-[node name="Zombie22" parent="." unique_id=1499053344 instance=ExtResource("3_76ybr")]
+[node name="2rvcxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxccZombie22" parent="." unique_id=1499053344 instance=ExtResource("3_76ybr")]
 position = Vector2(38477, 1581)
