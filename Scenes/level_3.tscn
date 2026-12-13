@@ -1038,3 +1038,16 @@ offset_top = 42.0
 offset_right = 317.0
 offset_bottom = 142.0
 texture = ExtResource("7_53xsp")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1207073592]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=749048316]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -33.5
+offset_right = 33.5
+offset_bottom = 23.0
+grow_horizontal = 2
+scale = Vector2(3, 3)
+text = "COINS :0"

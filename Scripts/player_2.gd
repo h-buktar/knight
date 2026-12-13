@@ -7,6 +7,7 @@ var is_attacking = false
 var is_dead = false
 var health = 3
 var damage_cooldown = false
+var coins = 0
 
 @onready var heart_1 = $"../Heart/Heart_1"
 @onready var heart_2 = $"../Heart/Heart_2"
@@ -134,3 +135,7 @@ func take_damage():
 func _on_hit_box_body_entered(body:Node2D) -> void:
 		if body.has_method("die"):
 			body.die()
+
+func collect_coin():
+	coins += 1
+	get_tree().current_scene.get_node("CanvasLayer/Label").text = "Coins: " + str(coins)
