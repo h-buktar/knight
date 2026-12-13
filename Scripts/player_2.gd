@@ -8,6 +8,11 @@ var is_dead = false
 var health = 3
 var damage_cooldown = false
 
+@onready var heart_1 = $"../Heart/Heart_1"
+@onready var heart_2 = $"../Heart/Heart_2"
+@onready var heart_3 = $"../Heart/Heart_3"
+
+
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hit_box: Area2D = $HitBox
 var hit_box_offset_x: float
@@ -107,6 +112,12 @@ func take_damage():
 		return
 		
 	health -= 1
+	if health == 2:
+		heart_3.hide()
+	elif health == 1:
+			heart_2.hide()
+	elif health == 0:
+				heart_1.hide()
 	print("CURRENT Health:", health)
 		
 	damage_cooldown = true
