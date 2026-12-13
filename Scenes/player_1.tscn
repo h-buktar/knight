@@ -230,6 +230,7 @@ animations = [{
 
 [node name="Player_1" type="CharacterBody2D" unique_id=886670915]
 position = Vector2(-1, 0)
+scale = Vector2(1.5, 1.5)
 collision_layer = 2
 script = ExtResource("1_tmdyv")
 
