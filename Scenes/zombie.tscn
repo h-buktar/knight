@@ -131,7 +131,6 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upi4o"]
-radius = 18.0
 height = 104.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]

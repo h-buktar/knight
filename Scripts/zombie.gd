@@ -5,6 +5,8 @@ const SPEED = 100.0
 const JUMP_VELOCITY = -400.0
 
 var Target = null
+var can_attack = true
+
 
 func _physics_process(delta: float) -> void:
 	if not is_on_floor():
@@ -26,9 +28,12 @@ func _physics_process(delta: float) -> void:
 		var collision = get_slide_collision(i)
 		var body = collision.get_collider()
 	
-		if body.name == "player_2":
+		if body.name == "player_2" and can_attack:
+			can_attack = false
 			print("ZOMBIE HIT PLAYER")
 			body.take_damage()
+			await get_tree().create_timer(1.5).timeout
+			can_attack = true
 	
 
 func _on_area_2d_body_entered(body: Node2D) -> void:

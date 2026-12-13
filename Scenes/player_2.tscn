@@ -294,7 +294,7 @@ radius = 14.0
 height = 86.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
-size = Vector2(20, 35)
+size = Vector2(37, 55)
 
 [node name="player_2" type="CharacterBody2D" unique_id=855370660]
 script = ExtResource("1_cgts5")
@@ -304,18 +304,19 @@ scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 animation = &"attack"
 autoplay = "idle"
+frame = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680934643]
 position = Vector2(1, 30)
 shape = SubResource("CapsuleShape2D_mcfkd")
 
 [node name="HitBox" type="Area2D" parent="." unique_id=943638425]
-position = Vector2(47, 32)
+position = Vector2(74, 22)
 monitoring = false
 metadata/_edit_group_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=2065836280]
-position = Vector2(1, 1)
+position = Vector2(9.5, -9.5)
 shape = SubResource("RectangleShape2D_upi4o")
 
 [node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=859632706]
