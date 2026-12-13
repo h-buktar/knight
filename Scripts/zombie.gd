@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 
-const SPEED = 300.0
+const SPEED = 100.0
 const JUMP_VELOCITY = -400.0
 
 var Target = null
@@ -27,7 +27,8 @@ func _physics_process(delta: float) -> void:
 		var body = collision.get_collider()
 	
 		if body.name == "player_2":
-			(body.die())
+			print("ZOMBIE HIT PLAYER")
+			body.take_damage()
 	
 
 func _on_area_2d_body_entered(body: Node2D) -> void:
@@ -40,3 +41,9 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 func _on_area_2d_body_exited(body: Node2D) -> void:
 	if body.name == "player_2":
 		Target = null
+
+
+func die():
+	$HurtSound.play()
+	await $HurtSound.finished
+	queue_free()

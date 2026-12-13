@@ -181,7 +181,7 @@ animations = [{
 }],
 "loop": 0,
 "name": &"attack",
-"speed": 10.0
+"speed": 15.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -302,10 +302,8 @@ script = ExtResource("1_cgts5")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]
 scale = Vector2(2, 2)
 sprite_frames = SubResource("SpriteFrames_upi4o")
-animation = &"die"
+animation = &"attack"
 autoplay = "idle"
-frame = 3
-frame_progress = 1.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1680934643]
 position = Vector2(1, 30)

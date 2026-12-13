@@ -5,6 +5,8 @@ const SPEED = 500.0
 var facing_direction = 1
 var is_attacking = false
 var is_dead = false
+var health = 3
+var damage_cooldown = false
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 @onready var hit_box: Area2D = $HitBox
@@ -13,6 +15,7 @@ var hit_box_offset_x: float
 func _ready():
 	hit_box.monitoring = false
 	hit_box_offset_x = abs(hit_box.position.x)
+	hit_box.body_entered.connect(_on_hit_box_body_entered)
 
 
 
@@ -68,12 +71,14 @@ func _input(event):
 		print("ATTACK KEY DETECTED!")
 		if not is_attacking:
 			is_attacking = true
+			hit_box.monitoring = true
 			animated_sprite.play("attack")
 		
 
 func _on_animated_sprite_2d_animation_finished() -> void:
 	if animated_sprite.animation == "attack":
 		is_attacking = false
+		hit_box.monitoring = false
 		
 
 
@@ -92,3 +97,27 @@ func die():
 		
 	await $AnimatedSprite2D.animation_finished
 	get_tree().reload_current_scene()
+	
+	
+func take_damage():
+	print("TAKE DAMAGE CALLED")
+	if is_dead or damage_cooldown:
+		return
+		
+		health -= 1
+		print("CURRENT Health:", health)
+		
+		damage_cooldown = true
+		
+		if health <= 0:
+			die()
+			return
+			
+			await get_tree().create_timer(1.0).timeout
+			damage_cooldown = false
+	
+	
+	
+func _on_hit_box_body_entered(body:Node2D) -> void:
+		if body.has_method("die"):
+			body.die()

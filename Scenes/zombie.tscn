@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://c7gi6j46f4qw8" path="res://Assets/Free-Urban-Zombie-Sprite-Sheet-Pixel-Art-Pack/Zombie_3/Idle.png" id="1_h3kin"]
 [ext_resource type="Script" uid="uid://brpei50e2tfjy" path="res://Scripts/zombie.gd" id="1_iyl7r"]
 [ext_resource type="Texture2D" uid="uid://dn2hx03pb54es" path="res://Assets/Free-Urban-Zombie-Sprite-Sheet-Pixel-Art-Pack/Zombie_3/Walk.png" id="1_n70j1"]
+[ext_resource type="AudioStream" uid="uid://c84rjp0gotash" path="res://Assets/cookiecheese-hurt-sound-531758.mp3" id="4_vy0uf"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xx3wb"]
 atlas = ExtResource("1_n70j1")
@@ -154,6 +155,9 @@ shape = SubResource("CapsuleShape2D_upi4o")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=237607369]
 position = Vector2(-3, 45)
 shape = SubResource("RectangleShape2D_upi4o")
+
+[node name="HurtSound" type="AudioStreamPlayer2D" parent="." unique_id=2074731707]
+stream = ExtResource("4_vy0uf")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]
 [connection signal="body_exited" from="Area2D" to="." method="_on_area_2d_body_exited"]
