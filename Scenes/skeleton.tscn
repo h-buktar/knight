@@ -1,8 +1,15 @@
 [gd_scene format=3 uid="uid://wbnjxkox2w8w"]
 
 [ext_resource type="Texture2D" uid="uid://bue8ubd6nm8bn" path="res://Assets/Skeleton enemy/Skeleton enemy/Skeleton enemy.png" id="1_81u3t"]
-[ext_resource type="Script" uid="uid://cepwoeqtshp8c" path="res://Scripts/skeleton.gd" id="1_vd5x3"]
 [ext_resource type="PackedScene" uid="uid://15r501vrh3pd" path="res://Scenes/killzone.tscn" id="2_vd5x3"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sdhy0"]
+radius = 40.0
+height = 174.0
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upi4o"]
+radius = 8.0
+height = 36.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pegji"]
 atlas = ExtResource("1_81u3t")
@@ -89,24 +96,25 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upi4o"]
-radius = 8.0
-height = 36.0
+[node name="Skeleton" type="CharacterBody2D" unique_id=1637271647]
 
-[node name="Skeleton" type="Node2D" unique_id=1213387791]
-script = ExtResource("1_vd5x3")
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=642405048]
+position = Vector2(-4, -3)
+shape = SubResource("CapsuleShape2D_sdhy0")
+
+[node name="Killzone" parent="." unique_id=454846557 instance=ExtResource("2_vd5x3")]
+scale = Vector2(5, 5)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Killzone" unique_id=1585532337]
+position = Vector2(-1, 0)
+shape = SubResource("CapsuleShape2D_upi4o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1372611781]
+position = Vector2(-4.9999995, -18.999998)
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 autoplay = "default"
 frame_progress = 0.92758375
-
-[node name="Killzone" parent="AnimatedSprite2D" unique_id=454846557 instance=ExtResource("2_vd5x3")]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatedSprite2D/Killzone" unique_id=1585532337]
-position = Vector2(-1, 0)
-shape = SubResource("CapsuleShape2D_upi4o")
 
 [node name="RayCastRight" type="RayCast2D" parent="." unique_id=1654354470]
 position = Vector2(-3, 42)

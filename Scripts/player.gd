@@ -1,7 +1,7 @@
 extends CharacterBody2D
 var coins = 0
 const SPEED = 900
-const JUMP_VELOCITY = -650.0
+const JUMP_VELOCITY = -700.0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 
