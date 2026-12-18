@@ -1318,28 +1318,64 @@ position = Vector2(75600, -1650)
 position = Vector2(75840, -1646)
 
 [node name="Coin292" parent="COINS" unique_id=1939478289 instance=ExtResource("5_vwg62")]
-position = Vector2(75983, -1843)
+position = Vector2(75952, -1843.0001)
 
 [node name="Coin293" parent="COINS" unique_id=750583230 instance=ExtResource("5_vwg62")]
-position = Vector2(76203, -1843)
+position = Vector2(76004, -1844.0001)
 
 [node name="Coin294" parent="COINS" unique_id=1191509237 instance=ExtResource("5_vwg62")]
-position = Vector2(76499, -1839)
+position = Vector2(76058, -1843)
 
 [node name="Coin295" parent="COINS" unique_id=693871780 instance=ExtResource("5_vwg62")]
-position = Vector2(76780, -1841)
+position = Vector2(76114, -1842.0001)
 
 [node name="Coin296" parent="COINS" unique_id=1087048322 instance=ExtResource("5_vwg62")]
-position = Vector2(76988, -1840)
+position = Vector2(76169, -1843.0001)
 
 [node name="Coin297" parent="COINS" unique_id=617290335 instance=ExtResource("5_vwg62")]
-position = Vector2(77281, -1839)
+position = Vector2(76230, -1842)
 
 [node name="Coin298" parent="COINS" unique_id=1183984515 instance=ExtResource("5_vwg62")]
-position = Vector2(77574, -1841)
+position = Vector2(76280, -1841)
 
 [node name="Coin299" parent="COINS" unique_id=1033181115 instance=ExtResource("5_vwg62")]
-position = Vector2(77839, -1839)
+position = Vector2(76326, -1845)
+
+[node name="Coin300" parent="COINS" unique_id=1593214403 instance=ExtResource("5_vwg62")]
+position = Vector2(76384, -1845)
+
+[node name="Coin301" parent="COINS" unique_id=965175106 instance=ExtResource("5_vwg62")]
+position = Vector2(76456, -1844)
+
+[node name="Coin302" parent="COINS" unique_id=1382425856 instance=ExtResource("5_vwg62")]
+position = Vector2(76531, -1844)
+
+[node name="Coin303" parent="COINS" unique_id=644421012 instance=ExtResource("5_vwg62")]
+position = Vector2(76610, -1845)
+
+[node name="Coin304" parent="COINS" unique_id=234808451 instance=ExtResource("5_vwg62")]
+position = Vector2(76691, -1842)
+
+[node name="Coin305" parent="COINS" unique_id=866174454 instance=ExtResource("5_vwg62")]
+position = Vector2(76768, -1842)
+
+[node name="Coin306" parent="COINS" unique_id=1241817402 instance=ExtResource("5_vwg62")]
+position = Vector2(76848, -1841)
+
+[node name="Coin307" parent="COINS" unique_id=1991237356 instance=ExtResource("5_vwg62")]
+position = Vector2(76939, -1841)
+
+[node name="Coin308" parent="COINS" unique_id=623247770 instance=ExtResource("5_vwg62")]
+position = Vector2(77022, -1842)
+
+[node name="Coin309" parent="COINS" unique_id=9760533 instance=ExtResource("5_vwg62")]
+position = Vector2(77108, -1842)
+
+[node name="Coin310" parent="COINS" unique_id=1302807100 instance=ExtResource("5_vwg62")]
+position = Vector2(77208, -1844)
+
+[node name="Coin311" parent="COINS" unique_id=737470561 instance=ExtResource("5_vwg62")]
+position = Vector2(77293, -1842)
 
 [node name="ZOMBIES" type="Node2D" parent="." unique_id=1220604564]
 position = Vector2(392, -98)
@@ -1464,18 +1500,9 @@ position = Vector2(71817, -1378)
 [node name="Zombie40" parent="ZOMBIES" unique_id=1072201451 instance=ExtResource("3_76ybr")]
 position = Vector2(74627, -1632)
 
-[node name="Zombie41" parent="ZOMBIES" unique_id=1397849938 instance=ExtResource("3_76ybr")]
-position = Vector2(75350, -1627)
-
-[node name="Zombie42" parent="ZOMBIES" unique_id=1978544311 instance=ExtResource("3_76ybr")]
-position = Vector2(76290, -1822)
-
-[node name="Zombie43" parent="ZOMBIES" unique_id=1069262004 instance=ExtResource("3_76ybr")]
-position = Vector2(77044, -1826)
-
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1486039510]
 z_index = -1
-position = Vector2(41391.25, 675.7501)
+position = Vector2(41288, 673)
 scale = Vector2(81.40576, 7.2192388)
 texture = ExtResource("6_qf6rc")
 
