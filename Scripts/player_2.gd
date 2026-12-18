@@ -102,6 +102,13 @@ func die():
 	$DeathSound.play()
 		
 	await $AnimatedSprite2D.animation_finished
+	var video_scene = preload("res://Scenes/death_video.tscn").instantiate()
+	get_tree().root.add_child(video_scene)
+	
+	var video = video_scene.get_node("VideoStreamPlayer")
+	video.play()
+	await video.finished
+	video_scene.queue_free()
 	get_tree().reload_current_scene()
 	
 	

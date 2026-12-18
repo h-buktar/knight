@@ -301,7 +301,7 @@ collision_layer = 3
 script = ExtResource("1_cgts5")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=971405579]
-scale = Vector2(2, 2)
+scale = Vector2(2.5, 2.5)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 animation = &"attack"
 autoplay = "idle"

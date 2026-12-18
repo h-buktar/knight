@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://m5fr7b0i4gc3"]
+
+[ext_resource type="VideoStream" uid="uid://jy366034kjbp" path="res://Assets/From-Klickpin.ogv" id="1_urhth"]
+[ext_resource type="Script" uid="uid://cwtuu67qkpv1a" path="res://Scripts/video_stream_player.gd" id="2_jb5sa"]
+
+[node name="DeathVideo" type="CanvasLayer" unique_id=897550362]
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1241311731]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("1_urhth")
+expand = true
+script = ExtResource("2_jb5sa")
