@@ -11,7 +11,7 @@ of the game.. and also the each level has its own baground sounds that makes gam
 
 You can play my game right now using the link [here](https://h-buktar.itch.io/knight).
 Here is a Screenshot of the game!
-![alt text]()
+![alt text](https://github.com/h-buktar/knight/commit/7b7bd3a710facbbd5a0ac35bbfae9b98496030f1)
 
 ## HOW THIS WAS MADE
 I made this using Godot 4.7.2 and wrote scripts using GDScript
