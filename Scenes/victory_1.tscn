@@ -2,6 +2,9 @@
 
 [ext_resource type="Texture2D" uid="uid://8os683on6fnk" path="res://Assets/854135885621475863.jpg" id="1_n06cn"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1fp7o"]
+bg_color = Color(0.67158324, 0.5908025, 0.42154837, 1)
+
 [node name="Victory" type="Control" unique_id=1113953588]
 layout_mode = 3
 anchors_preset = 15
@@ -14,17 +17,20 @@ grow_vertical = 2
 z_index = 1
 layout_mode = 0
 offset_left = 420.0
-offset_top = 481.0
+offset_top = 473.0
 offset_right = 788.0
-offset_bottom = 577.0
+offset_bottom = 569.0
+theme_override_colors/font_color = Color(0.034594305, 0.044639014, 0.0035786808, 1)
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_1fp7o")
 text = "NEXT LEVEL
 "
 
 [node name="TextureRect" type="TextureRect" parent="." unique_id=1976178744]
-layout_mode = 0
-offset_left = 11.0
-offset_top = -56.0
-offset_right = 1154.0
-offset_bottom = 638.0
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
 texture = ExtResource("1_n06cn")

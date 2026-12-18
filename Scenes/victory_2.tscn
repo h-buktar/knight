@@ -1,5 +1,11 @@
 [gd_scene format=3 uid="uid://v4ulbk6s5h4q"]
 
+[ext_resource type="VideoStream" uid="uid://dlmjithnei0nh" path="res://Assets/1000617556.ogv" id="1_rknhi"]
+[ext_resource type="Script" uid="uid://cwtuu67qkpv1a" path="res://Scripts/video_stream_player.gd" id="2_6q20t"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n06cn"]
+bg_color = Color(0.6627831, 0.6081524, 0.21601173, 1)
+
 [node name="Victory" type="Control" unique_id=207784411]
 layout_mode = 3
 anchors_preset = 15
@@ -9,9 +15,26 @@ grow_horizontal = 2
 grow_vertical = 2
 
 [node name="NextButton" type="Button" parent="." unique_id=1713575121]
+z_index = 1
 layout_mode = 0
-offset_right = 8.0
-offset_bottom = 8.0
+offset_left = 453.0
+offset_top = 400.0
+offset_right = 728.0
+offset_bottom = 496.0
+theme_override_colors/font_color = Color(0.009977643, 0.012341328, 0.0053497525, 1)
 theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_n06cn")
 text = "RESTART
 "
+
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1339238630]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+stream = ExtResource("1_rknhi")
+autoplay = true
+expand = true
+script = ExtResource("2_6q20t")
