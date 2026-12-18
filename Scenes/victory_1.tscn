@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://4r87lssxw4rh"]
 
 [ext_resource type="Texture2D" uid="uid://8os683on6fnk" path="res://Assets/854135885621475863.jpg" id="1_n06cn"]
+[ext_resource type="Script" uid="uid://dx7iyncjof1aj" path="res://Scripts/victory_1.gd" id="1_u80br"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1fp7o"]
 bg_color = Color(0.67158324, 0.5908025, 0.42154837, 1)
@@ -12,6 +13,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_u80br")
 
 [node name="NextButton" type="Button" parent="." unique_id=640667750]
 z_index = 1
@@ -33,4 +35,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("1_n06cn")
+
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]
