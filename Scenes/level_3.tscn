@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://crwsi8xe1sew0" path="res://Scenes/coin.tscn" id="5_vwg62"]
 [ext_resource type="Texture2D" uid="uid://1x7w5fb643kp" path="res://Assets/SBS - Seamless Space Backgrounds - Large 1024x1024/Large 1024x1024/Blue Nebula/Blue_Nebula_01-1024x1024.png" id="6_qf6rc"]
 [ext_resource type="Texture2D" uid="uid://clcnt6w4e5u6s" path="res://Assets/heart-Photoroom.png" id="7_53xsp"]
+[ext_resource type="PackedScene" uid="uid://bf7nkkhw0i6qu" path="res://Scenes/portal.tscn" id="8_5e78q"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g5cw1"]
 texture = ExtResource("1_ng0s0")
@@ -1544,3 +1545,6 @@ offset_bottom = 23.0
 grow_horizontal = 2
 scale = Vector2(3, 3)
 text = "COINS :0"
+
+[node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("8_5e78q")]
+position = Vector2(77569, -2063)
