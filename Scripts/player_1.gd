@@ -4,7 +4,7 @@ const SPEED = 500
 const JUMP_VELOCITY = -600.0
 
 var is_dead = false
-
+var coins = 0
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 func _physics_process(delta: float) -> void:
@@ -54,3 +54,8 @@ func die():
 	await get_tree().create_timer(2).timeout
 	
 	get_tree().reload_current_scene()
+
+
+func collect_coin():
+	coins += 1
+	get_tree().current_scene.get_node("CanvasLayer/Label").text = "Coins: " + str(coins)
