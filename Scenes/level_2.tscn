@@ -440,6 +440,9 @@ _data = {
 &"move": SubResource("Animation_uhnj4")
 }
 
+[sub_resource type="LabelSettings" id="LabelSettings_055b2"]
+font_size = 32
+
 [node name="Level_2" type="Node2D" unique_id=1906795120]
 position = Vector2(-505, -1081)
 metadata/_edit_group_ = true
@@ -1439,3 +1442,11 @@ autoplay = &"move"
 
 [node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("7_055b2")]
 position = Vector2(115893, -1433)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1578958613]
+
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=415040815]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "COINS:0"
+label_settings = SubResource("LabelSettings_055b2")
