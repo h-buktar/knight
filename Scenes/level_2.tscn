@@ -1421,6 +1421,7 @@ position = Vector2(684, 1217)
 metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="Player_1" unique_id=191381895]
+zoom = Vector2(0.5, 0.5)
 limit_bottom = 1000
 position_smoothing_enabled = true
 
