@@ -1411,7 +1411,7 @@ libraries/ = SubResource("AnimationLibrary_ait6c")
 autoplay = &"move"
 
 [node name="Player_1" parent="." unique_id=886670915 instance=ExtResource("1_v3rpw")]
-position = Vector2(465, 1210)
+position = Vector2(115252, -1259)
 metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="Player_1" unique_id=191381895]
