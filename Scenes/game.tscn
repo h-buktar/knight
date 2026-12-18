@@ -9,6 +9,7 @@
 [ext_resource type="PackedScene" uid="uid://wbnjxkox2w8w" path="res://Scenes/skeleton.tscn" id="7_1l0tm"]
 [ext_resource type="Texture2D" uid="uid://1x7w5fb643kp" path="res://Assets/SBS - Seamless Space Backgrounds - Large 1024x1024/Large 1024x1024/Blue Nebula/Blue_Nebula_01-1024x1024.png" id="8_v158k"]
 [ext_resource type="PackedScene" uid="uid://bf7nkkhw0i6qu" path="res://Scenes/portal.tscn" id="9_h4fw4"]
+[ext_resource type="AudioStream" uid="uid://nrbwqwij08m" path="res://Assets/Scheming-Weasel-faster(chosic.com).mp3" id="10_ldgsr"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wowpa"]
 texture = ExtResource("2_wrm1d")
@@ -1904,6 +1905,10 @@ font_color = Color(1, 0.93333334, 0.08627451, 1)
 outline_color = Color(1.8247963, 0.62295645, 1.8247963, 1)
 
 [node name="game" type="Node2D" unique_id=1167965041]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=874164313]
+stream = ExtResource("10_ldgsr")
+autoplay = true
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1044463859]
 position = Vector2(94, 14)

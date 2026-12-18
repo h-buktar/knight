@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://1x7w5fb643kp" path="res://Assets/SBS - Seamless Space Backgrounds - Large 1024x1024/Large 1024x1024/Blue Nebula/Blue_Nebula_01-1024x1024.png" id="6_qf6rc"]
 [ext_resource type="Texture2D" uid="uid://clcnt6w4e5u6s" path="res://Assets/heart-Photoroom.png" id="7_53xsp"]
 [ext_resource type="PackedScene" uid="uid://bf7nkkhw0i6qu" path="res://Scenes/portal.tscn" id="8_5e78q"]
+[ext_resource type="AudioStream" uid="uid://qjpfdnwmrno" path="res://Assets/Fluffing-a-Duck(chosic.com).mp3" id="9_l4wr6"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g5cw1"]
 texture = ExtResource("1_ng0s0")
@@ -437,7 +438,7 @@ tile_map_data = PackedByteArray("AAABAAAAAgAAAAMAAAABAAEAAgAAAAQAAAACAAAAAgABAAM
 tile_set = SubResource("TileSet_upi4o")
 
 [node name="player_2" parent="." unique_id=855370660 instance=ExtResource("2_g5cw1")]
-position = Vector2(71887, -1447)
+position = Vector2(56, -81)
 
 [node name="Camera2D" type="Camera2D" parent="player_2" unique_id=840992515]
 position = Vector2(-11, 4)
@@ -1496,7 +1497,7 @@ position = Vector2(74627, -1632)
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1486039510]
 z_index = -1
-position = Vector2(41353, 680)
+position = Vector2(41371, 708)
 scale = Vector2(81.40576, 7.2192388)
 texture = ExtResource("6_qf6rc")
 
@@ -1541,3 +1542,7 @@ text = "COINS :0"
 
 [node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("8_5e78q")]
 position = Vector2(77523, -2061)
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1265953395]
+stream = ExtResource("9_l4wr6")
+autoplay = true
