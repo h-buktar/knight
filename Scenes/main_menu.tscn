@@ -1,5 +1,11 @@
 [gd_scene format=3 uid="uid://132e73xvvq0p"]
 
+[ext_resource type="Texture2D" uid="uid://twceyryf4pce" path="res://Assets/VN_Works_PhotoEdit_20261218_153313.jpg" id="1_28flt"]
+[ext_resource type="Script" uid="uid://i6kp0jqf0kn8" path="res://Scripts/main_menu.gd" id="1_48xlc"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_upi4o"]
+bg_color = Color(0.7301241, 0.58069474, 0.036362976, 1)
+
 [node name="MainMenu" type="Control" unique_id=1098764242]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +13,27 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_48xlc")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=68171354]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_28flt")
+
+[node name="Button" type="Button" parent="." unique_id=1110293894]
+layout_mode = 0
+offset_left = 514.0
+offset_top = 582.0
+offset_right = 594.0
+offset_bottom = 632.0
+theme_override_colors/font_color = Color(0.0034316424, 0.003937208, 0.0008292562, 1)
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_upi4o")
+text = "PLAY
+"
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
