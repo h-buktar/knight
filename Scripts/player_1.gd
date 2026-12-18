@@ -3,8 +3,6 @@ extends CharacterBody2D
 const SPEED = 500
 const JUMP_VELOCITY = -600.0
 
-var health = 3
-var damage_cooldown = false
 var is_dead = false
 
 @onready var animated_sprite: AnimatedSprite2D = $AnimatedSprite2D
@@ -41,21 +39,14 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	
-func take_damage():
-	if is_dead or damage_cooldown:
-		return
-			
-	health -= 1
-	print("Health:", health)
-	if health <= 0:
-		die()
-		return
-		
-	damage_cooldown = true
-	await get_tree().create_timer(1.0).timeout
-	damage_cooldown = false
-	
+
+
 func die():
+	if is_dead:
+		return
 	is_dead = true
 	print("PLAYER DIED")
+	$DeathSound.play()
+	await get_tree().create_timer(2).timeout
+	
 	get_tree().reload_current_scene()

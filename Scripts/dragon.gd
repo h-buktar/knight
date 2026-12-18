@@ -22,7 +22,12 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x,0, SPEED)
 	
 	move_and_slide()
-
+	for i in range(get_slide_collision_count()):
+		var collision = get_slide_collision(i)
+		var body = collision.get_collider()
+		if body.has_method("die"):
+			body.die()
+			
 
 
 
@@ -30,11 +35,14 @@ func _physics_process(delta: float) -> void:
 func _on_area_2d_body_entered(body: Node2D) -> void:
 	print("Enter")
 	if body.name == "Player_1":
-		print("PLAYER FOUND")
 		Target = body
 		print("Target")
-
+		
 
 func _on_area_2d_body_exited(body: Node2D) -> void:
 	if body.name == "Player_1":
 		Target = null
+	
+
+
+	

@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://crwsi8xe1sew0" path="res://Scenes/coin.tscn" id="5_t7v2y"]
 [ext_resource type="PackedScene" uid="uid://dyoenpht3kido" path="res://Scenes/platform.tscn" id="6_cggpd"]
 [ext_resource type="PackedScene" uid="uid://bf7nkkhw0i6qu" path="res://Scenes/portal.tscn" id="7_055b2"]
+[ext_resource type="PackedScene" uid="uid://15r501vrh3pd" path="res://Scenes/killzone.tscn" id="8_2mgoq"]
 [ext_resource type="Texture2D" uid="uid://1x7w5fb643kp" path="res://Assets/SBS - Seamless Space Backgrounds - Large 1024x1024/Large 1024x1024/Blue Nebula/Blue_Nebula_01-1024x1024.png" id="8_vcilj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_smnlx"]
@@ -1411,7 +1412,7 @@ libraries/ = SubResource("AnimationLibrary_ait6c")
 autoplay = &"move"
 
 [node name="Player_1" parent="." unique_id=886670915 instance=ExtResource("1_v3rpw")]
-position = Vector2(2648, 1228)
+position = Vector2(684, 1217)
 metadata/_edit_group_ = true
 
 [node name="Camera2D" type="Camera2D" parent="Player_1" unique_id=191381895]
@@ -1434,3 +1435,6 @@ autoplay = &"move"
 
 [node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("7_055b2")]
 position = Vector2(115893, -1433)
+
+[node name="Killzone" parent="." unique_id=454846557 instance=ExtResource("8_2mgoq")]
+position = Vector2(646, 2350)

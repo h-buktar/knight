@@ -102,7 +102,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_upi4o"]
-size = Vector2(87, 119)
+size = Vector2(94, 97.375)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sdhy0"]
 size = Vector2(915, 147)
@@ -117,7 +117,7 @@ sprite_frames = SubResource("SpriteFrames_upi4o")
 animation = &"attack"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=943529933]
-position = Vector2(-33.5, 24.5)
+position = Vector2(-9, 8)
 shape = SubResource("RectangleShape2D_upi4o")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=259656193]

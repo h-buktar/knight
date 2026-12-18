@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ceppww027l3y8"]
+
+[ext_resource type="AudioStream" uid="uid://br2s22iqf3nqv" path="res://Assets/fahhh_KcgAXfs.mp3" id="1_mckv6"]
+
+[node name="KillZone_1" type="Area2D" unique_id=1107232224]
+
+[node name="Timer" type="Timer" parent="." unique_id=21782666]
+
+[node name="DeathSound" type="AudioStreamPlayer2D" parent="." unique_id=1163846975]
+stream = ExtResource("1_mckv6")
