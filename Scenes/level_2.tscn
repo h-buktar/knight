@@ -1367,40 +1367,40 @@ position = Vector2(113490, -1221)
 position = Vector2(113899, -1223)
 
 [node name="Coin285" parent="COIN" unique_id=1313072648 instance=ExtResource("5_t7v2y")]
-position = Vector2(114323, -1225)
+position = Vector2(114424, -1223)
 
 [node name="Coin286" parent="COIN" unique_id=316816204 instance=ExtResource("5_t7v2y")]
-position = Vector2(114711, -1227)
+position = Vector2(114536, -1225)
 
 [node name="Coin287" parent="COIN" unique_id=1619804679 instance=ExtResource("5_t7v2y")]
-position = Vector2(115109, -1230)
+position = Vector2(114639, -1224)
 
 [node name="Coin288" parent="COIN" unique_id=528031634 instance=ExtResource("5_t7v2y")]
-position = Vector2(115609, -1225)
+position = Vector2(114747, -1226)
 
 [node name="Coin289" parent="COIN" unique_id=511319557 instance=ExtResource("5_t7v2y")]
-position = Vector2(115960, -1227)
+position = Vector2(114207.01, -1225)
 
 [node name="Coin292" parent="COIN" unique_id=387634859 instance=ExtResource("5_t7v2y")]
-position = Vector2(116032, -1221)
+position = Vector2(115115.01, -1221)
 
 [node name="Coin293" parent="COIN" unique_id=1628520321 instance=ExtResource("5_t7v2y")]
-position = Vector2(116181, -1232)
+position = Vector2(115334, -1222)
 
 [node name="Coin294" parent="COIN" unique_id=1373062650 instance=ExtResource("5_t7v2y")]
-position = Vector2(115674, -1223)
+position = Vector2(114877, -1226)
 
 [node name="Coin295" parent="COIN" unique_id=996851502 instance=ExtResource("5_t7v2y")]
-position = Vector2(115754, -1221)
+position = Vector2(115001, -1222)
 
 [node name="Coin290" parent="COIN" unique_id=521649791 instance=ExtResource("5_t7v2y")]
-position = Vector2(116250, -1228)
+position = Vector2(115420.01, -1229)
 
 [node name="Coin296" parent="COIN" unique_id=527233440 instance=ExtResource("5_t7v2y")]
-position = Vector2(115860, -1223)
+position = Vector2(114327.01, -1228)
 
 [node name="Coin291" parent="COIN" unique_id=680315759 instance=ExtResource("5_t7v2y")]
-position = Vector2(116107, -1230)
+position = Vector2(115230.01, -1226)
 
 [node name="Platform" parent="COIN" unique_id=555325398 instance=ExtResource("6_cggpd")]
 position = Vector2(18747, 1062)
@@ -1433,4 +1433,4 @@ libraries/ = SubResource("AnimationLibrary_42uki")
 autoplay = &"move"
 
 [node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("7_055b2")]
-position = Vector2(116706, -1406)
+position = Vector2(115893, -1433)
