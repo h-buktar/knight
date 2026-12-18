@@ -1912,7 +1912,7 @@ tile_map_data = PackedByteArray("AACHAR0AAQAIABMAAACIAR0AAQAJABMAAACJAR0AAQAKABM
 tile_set = SubResource("TileSet_upi4o")
 
 [node name="Player" parent="." unique_id=21843387 groups=["player"] instance=ExtResource("1_ebmjs")]
-position = Vector2(70813, -213)
+position = Vector2(17764, 770)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=554157824]
 position = Vector2(-19.333334, -11.666667)

@@ -437,10 +437,12 @@ tile_map_data = PackedByteArray("AAABAAAAAgAAAAMAAAABAAEAAgAAAAQAAAACAAAAAgABAAM
 tile_set = SubResource("TileSet_upi4o")
 
 [node name="player_2" parent="." unique_id=855370660 instance=ExtResource("2_g5cw1")]
-position = Vector2(76925, -1888)
+position = Vector2(71887, -1447)
 
 [node name="Camera2D" type="Camera2D" parent="player_2" unique_id=840992515]
+position = Vector2(-11, 4)
 zoom = Vector2(1.5, 1.5)
+limit_bottom = 800
 
 [node name="COINS" type="Node2D" parent="." unique_id=782455764]
 position = Vector2(55, 3)
@@ -1538,4 +1540,4 @@ scale = Vector2(3, 3)
 text = "COINS :0"
 
 [node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("8_5e78q")]
-position = Vector2(77569, -2063)
+position = Vector2(77523, -2061)
