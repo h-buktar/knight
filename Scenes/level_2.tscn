@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://cu2lpme38nik1" path="res://Scenes/dragon.tscn" id="3_12fag"]
 [ext_resource type="PackedScene" uid="uid://crwsi8xe1sew0" path="res://Scenes/coin.tscn" id="5_t7v2y"]
 [ext_resource type="PackedScene" uid="uid://dyoenpht3kido" path="res://Scenes/platform.tscn" id="6_cggpd"]
+[ext_resource type="PackedScene" uid="uid://bf7nkkhw0i6qu" path="res://Scenes/portal.tscn" id="7_055b2"]
 [ext_resource type="Texture2D" uid="uid://1x7w5fb643kp" path="res://Assets/SBS - Seamless Space Backgrounds - Large 1024x1024/Large 1024x1024/Blue Nebula/Blue_Nebula_01-1024x1024.png" id="8_vcilj"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_smnlx"]
@@ -1430,3 +1431,6 @@ scale = Vector2(3, 3)
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Platform2" unique_id=765439706]
 libraries/ = SubResource("AnimationLibrary_42uki")
 autoplay = &"move"
+
+[node name="Portal" parent="." unique_id=1437675900 instance=ExtResource("7_055b2")]
+position = Vector2(116706, -1406)
