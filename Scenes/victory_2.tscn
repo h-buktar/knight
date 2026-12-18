@@ -18,11 +18,12 @@ script = ExtResource("1_6q20t")
 
 [node name="NextButton" type="Button" parent="." unique_id=1713575121]
 z_index = 1
-layout_mode = 0
+layout_mode = 1
 offset_left = 453.0
 offset_top = 400.0
 offset_right = 728.0
 offset_bottom = 496.0
+mouse_filter = 2
 theme_override_colors/font_color = Color(0.009977643, 0.012341328, 0.0053497525, 1)
 theme_override_font_sizes/font_size = 64
 theme_override_styles/normal = SubResource("StyleBoxFlat_n06cn")

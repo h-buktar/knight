@@ -437,7 +437,7 @@ tile_map_data = PackedByteArray("AAABAAAAAgAAAAMAAAABAAEAAgAAAAQAAAACAAAAAgABAAM
 tile_set = SubResource("TileSet_upi4o")
 
 [node name="player_2" parent="." unique_id=855370660 instance=ExtResource("2_g5cw1")]
-position = Vector2(48, -62)
+position = Vector2(76925, -1888)
 
 [node name="Camera2D" type="Camera2D" parent="player_2" unique_id=840992515]
 zoom = Vector2(1.5, 1.5)
@@ -1368,15 +1368,6 @@ position = Vector2(76939, -1841)
 
 [node name="Coin308" parent="COINS" unique_id=623247770 instance=ExtResource("5_vwg62")]
 position = Vector2(77022, -1842)
-
-[node name="Coin309" parent="COINS" unique_id=9760533 instance=ExtResource("5_vwg62")]
-position = Vector2(77108, -1842)
-
-[node name="Coin310" parent="COINS" unique_id=1302807100 instance=ExtResource("5_vwg62")]
-position = Vector2(77208, -1844)
-
-[node name="Coin311" parent="COINS" unique_id=737470561 instance=ExtResource("5_vwg62")]
-position = Vector2(77293, -1842)
 
 [node name="ZOMBIES" type="Node2D" parent="." unique_id=1220604564]
 position = Vector2(392, -98)
