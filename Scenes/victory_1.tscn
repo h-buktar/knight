@@ -43,6 +43,7 @@ texture = ExtResource("1_n06cn")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=428536516]
 stream = SubResource("AudioStreamMP3_u80br")
+volume_db = 12.636
 autoplay = true
 
 [connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

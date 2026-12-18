@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
-const SPEED = 500
-const JUMP_VELOCITY = -600.0
+const SPEED = 700
+const JUMP_VELOCITY = -650.0
 
 var is_dead = false
 var coins = 0
