@@ -1,0 +1,30 @@
+# Knight
+
+knight is a 2D platformer game. Which have 3 levels in total  and in each level there are different enemies and players.
+In each levels it increaments . like in level 1 the enemy can just  move left to right , the player can only run away from enemy and nt else 
+but in every level the things get upgrade. like the moving platform  the enemy follows the player when it gets near ,
+and in level 3 the player can finally attack enemy and in level 3 the player has 3 hearts and he have to face zombies and many things
+ and there are coins to collect. also the thingss that actually make this game special is the memes it haves like . whenever the player dies
+the faaaahhahahahahahha sound plays . then the victory scenes . each victory scens are crazy . that led u to hold up till last
+of the game.. and also the each level has its own baground sounds that makes game more intresting it also haves the main menu .........
+
+
+You can play my game right now using the link [here](https://h-buktar.itch.io/knight).
+Here is a Screenshot of the game!
+![alt text]()
+
+## HOW THIS WAS MADE
+I made this using Godot 4.7.2 and wrote scripts using GDScript
+
+## heres how to run the project :)
+Clone the source code to your device
+```sh
+git clone 
+```
+and be joyous!
+
+## Controls for the game
+
+Spacebar => Jump
+Left/Right Arrow Keys => Player Movement
+And only for level 3  alt => attack
