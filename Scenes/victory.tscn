@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://cpwrw4ldhu2s4" path="res://Assets/cat meme cat saying yes 🤑🤑🤑.jpg" id="1_1fp7o"]
 [ext_resource type="Script" uid="uid://bcfyaglxroapv" path="res://Scripts/victory.gd" id="1_pyhgl"]
+[ext_resource type="AudioStream" uid="uid://7kww3f14laq0" path="res://Assets/song-aura.mp3" id="3_o3goa"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rknhi"]
 bg_color = Color(0.84854394, 0.90892786, 0.1738075, 1)
@@ -37,5 +38,9 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 texture = ExtResource("1_1fp7o")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1948217486]
+stream = ExtResource("3_o3goa")
+autoplay = true
 
 [connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]

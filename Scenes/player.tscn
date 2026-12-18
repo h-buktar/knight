@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://cs7c2q7grh3js" path="res://Scripts/player.gd" id="1_cvnsp"]
 [ext_resource type="Texture2D" uid="uid://bgx3t60jljdby" path="res://Assets/template_free/male_hero_template.png" id="1_v0iea"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upi4o"]
+height = 36.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_cvnsp"]
 atlas = ExtResource("1_v0iea")
 region = Rect2(0, 128, 128, 128)
@@ -252,19 +255,16 @@ animations = [{
 "speed": 10.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_upi4o"]
-height = 36.0
-
 [node name="Player" type="CharacterBody2D" unique_id=21843387]
 scale = Vector2(3, 3)
 collision_layer = 2
 script = ExtResource("1_cvnsp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1299859676]
+shape = SubResource("CapsuleShape2D_upi4o")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1528669861]
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_upi4o")
 animation = &"idle"
 autoplay = "idle"
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1299859676]
-shape = SubResource("CapsuleShape2D_upi4o")

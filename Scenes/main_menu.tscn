@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://twceyryf4pce" path="res://Assets/VN_Works_PhotoEdit_20261218_153313.jpg" id="1_28flt"]
 [ext_resource type="Script" uid="uid://i6kp0jqf0kn8" path="res://Scripts/main_menu.gd" id="1_48xlc"]
+[ext_resource type="AudioStream" uid="uid://48bf62s0feqa" path="res://Assets/avengers_infinity_war.mp3" id="3_1ehe0"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_upi4o"]
 bg_color = Color(0.7301241, 0.58069474, 0.036362976, 1)
@@ -35,5 +36,9 @@ theme_override_font_sizes/font_size = 30
 theme_override_styles/normal = SubResource("StyleBoxFlat_upi4o")
 text = "PLAY
 "
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=943234151]
+stream = ExtResource("3_1ehe0")
+autoplay = true
 
 [connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

@@ -19,4 +19,5 @@ func _on_timer_timeout() -> void:
 	
 	death_sound.play()
 	await death_sound.finished
+	
 	get_tree().reload_current_scene()
