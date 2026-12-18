@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://v4ulbk6s5h4q"]
 
+[ext_resource type="Script" uid="uid://cc8t5vs21fqco" path="res://Scripts/victory_2.gd" id="1_6q20t"]
 [ext_resource type="VideoStream" uid="uid://dlmjithnei0nh" path="res://Assets/1000617556.ogv" id="1_rknhi"]
 [ext_resource type="Script" uid="uid://cwtuu67qkpv1a" path="res://Scripts/video_stream_player.gd" id="2_6q20t"]
 
@@ -13,6 +14,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_6q20t")
 
 [node name="NextButton" type="Button" parent="." unique_id=1713575121]
 z_index = 1
@@ -38,3 +40,5 @@ stream = ExtResource("1_rknhi")
 autoplay = true
 expand = true
 script = ExtResource("2_6q20t")
+
+[connection signal="pressed" from="NextButton" to="." method="_on_next_button_pressed"]
