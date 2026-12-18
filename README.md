@@ -19,7 +19,7 @@ I made this using Godot 4.7.2 and wrote scripts using GDScript
 ## heres how to run the project :)
 Clone the source code to your device
 ```sh
-git clone 
+git clone https://github.com/h-buktar/knight
 ```
 and be joyous!
 
