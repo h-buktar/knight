@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Knight"
-run/main_scene="uid://132e73xvvq0p"
+run/main_scene="uid://dou2w2td4u0li"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
