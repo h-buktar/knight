@@ -13,10 +13,10 @@ You can play my game right now using the link [here](https://h-buktar.itch.io/kn
 Here is a Screenshot of the game!
 ![alt text](https://github.com/h-buktar/knight/commit/7b7bd3a710facbbd5a0ac35bbfae9b98496030f1)
 
-## HOW THIS WAS MADE
+## TECHNOLOGIES USED
 I made this using Godot 4.7.2 and wrote scripts using GDScript
 
-## heres how to run the project :)
+## INSTALLATION :)
 Clone the source code to your device
 ```sh
 git clone https://github.com/h-buktar/knight
@@ -28,3 +28,9 @@ and be joyous!
 Spacebar => Jump
 Left/Right Arrow Keys => Player Movement
 And only for level 3  alt => attack
+
+
+## ABOUT THE BUG 
+I played the game twice and told my friend to also play.. it  he and myself didnt find the error but though I rechecked the physics Layer 0 and reapplied it .. and ig it's an glitch or smt ... cause i didnt find the error ..cause the tile map is so big 😭 .. i could accidentally missed that spot...  and i appreciate.. that u found my game cool😎
+and thx.. for reviewing it twice also appreciate ur patience regarding it ✌️.. 
+#OG REVIEWER
