@@ -34,3 +34,7 @@ And only for level 3  alt => attack
 I played the game twice and told my friend to also play.. it  he and myself didnt find the error but though I rechecked the physics Layer 0 and reapplied it .. and ig it's an glitch or smt ... cause i didnt find the error ..cause the tile map is so big 😭 .. i could accidentally missed that spot...  and i appreciate.. that u found my game cool😎
 and thx.. for reviewing it twice also appreciate ur patience regarding it ✌️.. 
 #OG REVIEWER
+
+
+# ALSO ADDED WINDOWS TEMPALTES TO RUN LOCALLY
+I installed the templates .. now u can download my game.
